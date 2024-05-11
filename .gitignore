@@ -1,2 +1,4 @@
 /data
 *.class
+config.bat
+node_modules
